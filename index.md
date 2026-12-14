@@ -34,3 +34,9 @@ My Project is mainly focusing on image processing. In collaboration with a group
 ## My Blog
 
 [My Blog](blog.html)
+
+## My Game
+
+<iframe src="{{ '/styx.html' | relative_url }}" width="100%" height="600" style="border:0;" allowfullscreen></iframe>
+
+[Play fullscreen]({{ '/styx.html' | relative_url }})
